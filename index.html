@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chris Storm — Independent Filmmaker</title>
+  <meta name="description" content="Chris Storm — Independent filmmaker, director and storyteller. Horror, thriller, found footage and documentary.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#home">CHRIS<span>STORM</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#kino">Chris Storm Kino</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">INDEPENDENT FILMMAKER • HORROR • THRILLER</p>
+        <h1>CHRIS<br><span>STORM</span></h1>
+        <p class="hero-copy">Independent films. Real stories. Dark ideas.</p>
+        <a class="button" href="#kino">ENTER CHRIS STORM KINO</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div>
+        <p class="eyebrow">ÜBER CHRIS STORM</p>
+        <h2>Kristijan<br>Stojcevic</h2>
+        <p>
+          Mein Name ist Kristijan Stojcevic, unter meinem Künstlernamen Chris Storm
+          arbeite ich als Regisseur und Filmemacher.
+        </p>
+        <p>
+          Meine ersten eigenen Filme habe ich bereits im Alter von 16 Jahren gedreht.
+          Gemeinsam mit meinen Cousins entstanden damals erste kleine Kurzfilme, unter
+          anderem im Stil von Jackie-Chan-Filmen. Diese Projekte waren mein Einstieg in
+          die praktische Filmproduktion.
+        </p>
+        <p>
+          Mit Anfang 20 begann ich, mich intensiver mit Filmproduktion, Filmsprache,
+          Kameraarbeit, Schnitt und visueller Gestaltung auseinanderzusetzen. Viele
+          meiner Projekte entstanden zunächst privat und dienten dazu, neue Techniken
+          auszuprobieren, Fehler zu machen und daraus zu lernen.
+        </p>
+        <p>
+          Ich habe mir meine Kenntnisse und Fähigkeiten über die Jahre überwiegend
+          selbstständig und autodidaktisch aufgebaut. Durch eigene Projekte, praktische
+          Erfahrungen und die kontinuierliche Auseinandersetzung mit Filmproduktion
+          habe ich mir Kenntnisse in unterschiedlichen Bereichen angeeignet.
+        </p>
+        <p>
+          Mein Anspruch ist es, eine Idee nicht nur zu entwickeln, sondern sie möglichst
+          selbstständig von der ersten Idee bis zum fertigen Video umzusetzen.
+        </p>
+      </div>
+      <aside class="bio-card">
+        <div class="bio-line"><b>BERUF</b><span>Regisseur · Filmemacher · Video Editor · Videograf</span></div>
+        <div class="bio-line"><b>ARBEITSWEISE</b><span>Autodidaktisch · Independent Production</span></div>
+        <div class="bio-line"><b>BEREICHE</b><span>Drehbuch · Konzeption · Regie · Kamera · Schnitt · Color Grading · VFX · Postproduktion</span></div>
+        <div class="bio-line"><b>WEITERE ARBEITEN</b><span>Dokumentation · Commercial · Sport · Social Media</span></div>
+        <div class="bio-line"><b>INSTAGRAM</b><span>@kiko.kristijan_</span></div>
+        <div class="bio-line"><b>CONTACT</b><span>chrisstormfilms@gmail.com</span></div>
+      </aside>
+    </section>
+
+    <section id="kino" class="section kino">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">STREAMING ARCHIVE</p>
+          <h2>Chris Storm Kino</h2>
+        </div>
+        <p class="section-note">Independent films & documentaries</p>
+      </div>
+
+      <div class="rail" id="filmRail"></div>
+    </section>
+
+    <section class="section statement">
+      <div class="quote">“HORROR LIVES HERE.”</div>
+      <p>Short films, experiments and independent cinema — all in one place.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="eyebrow">CONTACT & BOOKING</p>
+        <h2>Let's make something.</h2>
+        <p>For filmmaking, directing, creative projects, collaborations and booking:</p>
+        <a class="email" href="mailto:chrisstormfilms@gmail.com">chrisstormfilms@gmail.com</a>
+      </div>
+      <div class="contact-actions">
+        <!-- Replace the placeholder Instagram URL with the final profile URL. -->
+        <a class="button secondary" href="https://www.instagram.com/kiko.kristijan_/" target="_blank" rel="noopener">INSTAGRAM</a>
+        <a class="button" href="mailto:chrisstormfilms@gmail.com?subject=Booking%20%2F%20Collaboration">BOOK CHRIS STORM</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Chris Storm</span>
+    <span>Independent Cinema</span>
+  </footer>
+
+  <div class="modal" id="playerModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="player">
+      <button class="close" data-close aria-label="Close">×</button>
+      <div class="video-wrap"><iframe id="playerFrame" src="" title="Chris Storm film player"
+        allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="player-info">
+        <p class="eyebrow" id="playerMeta"></p>
+        <h3 id="playerTitle"></h3>
+        <p id="playerDescription"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
